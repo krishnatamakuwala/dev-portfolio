@@ -114,6 +114,18 @@ const projects: IProject[] = [
         imageClipped: true
     },
     {
+        name: 'NZ Electricity Generation',
+        description: [
+            'Looked at 22 months of half-hourly New Zealand generation data (about 75,700 GWh) to see how much of it was renewable, broken down by fuel, month, season and hour of day.','Combined 22 monthly files and reshaped the half-hour columns into rows. Then I cleaned the fuel codes and built the fuel and date tables for the data model.',
+            'About 91% of generation was renewable. It fell to about 78% in March 2025, when gas and coal filled the gap. Solar was at least 50% higher in every month of 2026 than in the same month of 2025.'
+        ],
+        stack: ['Power BI Desktop', 'Power Query', 'DAX'],
+        sourceCode: 'https://github.com/krishnatamakuwala/nz_electricity_generation',
+        livePreview: null,
+        image: 'nz-electricity-generation.jpg',
+        imageClipped: true
+    },
+    {
         name: 'Dev Portfolio',
         description: [
             'A simple, responsive, and minimal portfolio for a developers to showcase their work experience, projects, education and achievements.',
